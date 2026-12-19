@@ -6,11 +6,11 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Cake.Frosting" Version="6.3.0" />
+        <PackageReference Include="Cake.Frosting" Version="7.1.0" />
         <PackageReference Include="Cake.Json" Version="11.0.0" />
-        <PackageReference Include="NuGet.Packaging" Version="7.9.0" />
-        <PackageReference Include="NuGet.Protocol" Version="7.9.0" />
-        <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+        <PackageReference Include="NuGet.Packaging" Version="8.0.1" />
+        <PackageReference Include="NuGet.Protocol" Version="8.0.1" />
+        <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
     </ItemGroup>
 
     <ItemGroup>

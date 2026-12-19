@@ -6,8 +6,8 @@
     "Tehtelev"
   ],
   "description": "Limits the number of blocks falling at the same time",
-  "Version": "0.4.0",
+  "Version": "0.5.0",
   "dependencies": {
-    "game": "1.22.0"
+    "game": "1.23.0-pre.4"
   }
 }
